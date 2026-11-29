@@ -8904,6 +8904,14 @@
       "source": "US Census geocoder",
       "checked": "2026-11-29",
       "notInDirectory": true
+    },
+    "Uptown Sporting Club": {
+      "street": "1131 Uptown Park Blvd",
+      "lat": 29.756155,
+      "lng": -95.457641,
+      "source": "US Census geocoder",
+      "checked": "2026-11-29",
+      "notInDirectory": true
     }
   }
 }
