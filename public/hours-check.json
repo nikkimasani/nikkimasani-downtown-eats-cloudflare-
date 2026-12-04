@@ -1,12 +1,7 @@
 {
- "checked": "2026-12-03",
- "sitesWithHours": 23,
+ "checked": "2026-12-04",
+ "sitesWithHours": 22,
  "flags": {
-  "Artistry": {
-   "site": "Sun closed · Mon closed · Tue 11am–11:59pm · Wed 12am–2:45am, 11am–11:59pm · Thu 12am–2:45am, 11am–11:59pm · Fri 12am–2:45am, 11am–11:59pm · Sat 12am–2:45am",
-   "url": "http://artistryhouston.com",
-   "slots": 134
-  },
   "Bayou & Bottle": {
    "site": "Sun 11am–12am · Mon 7am–12am · Tue 7am–12am · Wed 7am–12am · Thu 7am–12am · Fri 7am–12am · Sat 11am–12am",
    "url": "http://bayouandbottle.com",
