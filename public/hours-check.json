@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-10",
- "sitesWithHours": 26,
+ "checked": "2026-12-11",
+ "sitesWithHours": 23,
  "flags": {
   "Artistry": {
    "site": "Sun closed · Mon closed · Tue 11am–11:59pm · Wed 12am–2:45am, 11am–11:59pm · Thu 12am–2:45am, 11am–11:59pm · Fri 12am–2:45am, 11am–11:59pm · Sat 12am–2:45am",
@@ -47,11 +47,6 @@
    "url": "https://www.rosalieitaliansoul.com/",
    "slots": 118
   },
-  "Thrive Juices": {
-   "site": "Sun 8am–9pm · Mon 8am–9pm · Tue 8am–9pm · Wed 8am–9pm · Thu 8am–10pm · Fri 8am–10pm · Sat 8am–10pm",
-   "url": "http://www.thrivejuices.com",
-   "slots": 42
-  },
   "Toro Toro": {
    "site": "Sun 5:30pm–10pm · Mon 5:30pm–10pm · Tue 5:30pm–10pm · Wed 5:30pm–10pm · Thu 5:30pm–10pm · Fri 5:30pm–10pm · Sat 5:30pm–10pm",
    "url": "http://torotorohouston.com",
@@ -66,11 +61,6 @@
    "site": "Sun 2pm–11pm · Mon 4pm–10pm · Tue 4pm–10pm · Wed 4pm–10pm · Thu 4pm–10pm · Fri 4pm–2am · Sat 3pm–2am",
    "url": "https://sohogardenhtx.com/",
    "slots": 84
-  },
-  "Stanton's City Bites": {
-   "site": "Sun 11am–4pm · Mon closed · Tue 11am–8pm · Wed 11am–8pm · Thu 11am–8pm · Fri 11am–9pm · Sat 11am–9pm",
-   "url": "https://www.stantonscitybites.com/",
-   "slots": 10
   },
   "Honeychild's": {
    "site": "Sun 12pm–6pm · Mon closed · Tue 12pm–10pm · Wed 12pm–10pm · Thu 12pm–10pm · Fri 12pm–10pm · Sat 12pm–10pm",
